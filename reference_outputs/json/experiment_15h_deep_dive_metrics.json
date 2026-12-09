@@ -1,0 +1,15 @@
+{
+  "final_gini": 0.6170457783055409,
+  "initial_gini": 0.3344681986883473,
+  "top_features": [
+    "Thr_North",
+    "Thr_East",
+    "Dly_North",
+    "Dly_East",
+    "Z_North",
+    "Z_East"
+  ],
+  "kurtosis": -1.6860106857613824,
+  "skewness": 0.0014017471784198727,
+  "mean_value_estimate": 183094.8802709961
+}

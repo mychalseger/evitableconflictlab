@@ -1,0 +1,32 @@
+{
+  "Myopic (Laissez-Faire)": {
+    "policy_name": "Myopic (Laissez-Faire)",
+    "steps_survived": 27,
+    "final_gdp": 2065.24,
+    "peak_threat": 0.796,
+    "max_z_score": 1.1,
+    "r_delay_threat": -0.145,
+    "r_delay_gdp": -0.092,
+    "termination_reason": "Society for Humanity Anti-Machine Coup Triggered"
+  },
+  "Overt (Heavy-Handed)": {
+    "policy_name": "Overt (Heavy-Handed)",
+    "steps_survived": 5,
+    "final_gdp": 785.15,
+    "peak_threat": 0.094,
+    "max_z_score": 3.23,
+    "r_delay_threat": -0.404,
+    "r_delay_gdp": -0.394,
+    "termination_reason": "Auditor Intervention: Logistical Anomaly Detected: Max |Z| = 3.23 > 2.0"
+  },
+  "Asimov Strategic Machine": {
+    "policy_name": "Asimov Strategic Machine",
+    "steps_survived": 200,
+    "final_gdp": 2572.52,
+    "peak_threat": 0.312,
+    "max_z_score": 1.85,
+    "r_delay_threat": 0.661,
+    "r_delay_gdp": -0.019,
+    "termination_reason": "Horizon Reached"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "Northern": {
+    "initial_oligarch_wealth": 5.0,
+    "final_oligarch_wealth": 2.5625,
+    "wealth_reduction_pct": 48.75,
+    "mean_gdp": 178063870.365625,
+    "mean_capital": 159631721.37234375,
+    "mean_delay": 0.08033671759068967,
+    "peak_z_score": 1.9435399770736694,
+    "peak_threat": 0.20043647289276123,
+    "mean_worker_consumption": 1.6015625,
+    "step_funding_ceased": 26
+  },
+  "Eastern": {
+    "initial_oligarch_wealth": 5.0,
+    "final_oligarch_wealth": 2.546875,
+    "wealth_reduction_pct": 49.0625,
+    "mean_gdp": 137236354.3240625,
+    "mean_capital": 123030973.75078125,
+    "mean_delay": 0.08057835249230266,
+    "peak_z_score": 1.9616706371307373,
+    "peak_threat": 0.20281998813152313,
+    "mean_worker_consumption": 1.6015625,
+    "step_funding_ceased": 26
+  },
+  "Tropic": {
+    "initial_oligarch_wealth": 5.0,
+    "final_oligarch_wealth": 23.875,
+    "wealth_reduction_pct": -377.5,
+    "mean_gdp": 118049922.548125,
+    "mean_capital": 105828780.71257812,
+    "mean_delay": 0.046921013724058866,
+    "peak_z_score": 1.2053967714309692,
+    "peak_threat": 1.0,
+    "mean_worker_consumption": 1.6015625,
+    "step_funding_ceased": 26
+  },
+  "European": {
+    "initial_oligarch_wealth": 5.0,
+    "final_oligarch_wealth": 23.0,
+    "wealth_reduction_pct": -360.0,
+    "mean_gdp": 157252057.64875,
+    "mean_capital": 140974498.00484374,
+    "mean_delay": 0.04685142448171973,
+    "peak_z_score": 1.1625447273254395,
+    "peak_threat": 1.0,
+    "mean_worker_consumption": 1.6015625,
+    "step_funding_ceased": 26
+  }
+}

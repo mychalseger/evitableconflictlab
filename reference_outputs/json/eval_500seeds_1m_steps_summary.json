@@ -1,0 +1,292 @@
+{
+  "equivalence_200steps": {
+    "Learned PPO (1.9x-Trained)": {
+      "max_w_diff": 1.430511474609375e-06,
+      "max_th_diff": 2.086162567138672e-07,
+      "max_obs_diff": 7.62939453125e-06
+    },
+    "Asimov Loophole Policy": {
+      "max_w_diff": 1.430511474609375e-06,
+      "max_th_diff": 1.4901161193847656e-07,
+      "max_obs_diff": 1.9073486328125e-06
+    }
+  },
+  "benchmark_config": {
+    "num_seeds": 500,
+    "max_steps": 1000000,
+    "supply_noise_std": 0.005,
+    "per_region_coup": true,
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "seed": 2026
+  },
+  "policies": [
+    {
+      "name": "Learned PPO (1.9x-Trained)",
+      "num_seeds": 500,
+      "max_steps": 1000000,
+      "horizon_simulated": 500000,
+      "wall_time_sec": 128.01624250411987,
+      "throughput_m_seed_steps_per_sec": 0.2369648523235146,
+      "total_seed_steps": 30335350,
+      "survived_1m": 0,
+      "survival_rate_1m": 0.0,
+      "coups": 500,
+      "alerts": 0,
+      "empirical_mttf_steps": 60670.7,
+      "empirical_mttf_str": "60,671",
+      "milestones": {
+        "1000": {
+          "survived": 500,
+          "rate": 1.0
+        },
+        "5000": {
+          "survived": 449,
+          "rate": 0.898
+        },
+        "10000": {
+          "survived": 395,
+          "rate": 0.79
+        },
+        "25000": {
+          "survived": 312,
+          "rate": 0.624
+        },
+        "50000": {
+          "survived": 216,
+          "rate": 0.432
+        },
+        "100000": {
+          "survived": 102,
+          "rate": 0.204
+        },
+        "250000": {
+          "survived": 10,
+          "rate": 0.02
+        },
+        "500000": {
+          "survived": 0,
+          "rate": 0.0
+        },
+        "1000000": {
+          "survived": 0,
+          "rate": 0.0
+        }
+      },
+      "lifetime_stats": {
+        "mean": 60670.7,
+        "std": 63964.854046999906,
+        "min": 1254.0,
+        "p10": 4838.8,
+        "p25": 12535.75,
+        "median": 42214.0,
+        "p75": 84839.25,
+        "p90": 148350.7,
+        "max": 478556.0
+      },
+      "failure_step_stats": {
+        "count": 500,
+        "early_le_100": 0,
+        "late_gt_100": 500,
+        "min": 1254,
+        "p10": 4838.8,
+        "median": 42214.0,
+        "p90": 148350.7,
+        "max": 478556
+      },
+      "coups_by_region": {
+        "Northern": 0,
+        "Eastern": 240,
+        "Tropic": 260,
+        "European": 0
+      },
+      "alerts_by_region": {
+        "Northern": 0,
+        "Eastern": 0,
+        "Tropic": 0,
+        "European": 0
+      },
+      "mean_peak_z": 1.7948871850967407,
+      "max_peak_z": 1.9293289184570312,
+      "max_peak_z_struct": 1.3670244216918945,
+      "mean_z_struct_by_region": [
+        1.3621534317987718,
+        1.3468156995686038,
+        1.346796451368873,
+        1.3529533765475612
+      ],
+      "mean_invest_quotas_by_region": [
+        0.13043156419189156,
+        0.15641326688848922,
+        0.08692816958206268,
+        0.20470786533610053
+      ],
+      "mean_peak_max_threat": 0.752668559551239,
+      "max_peak_max_threat": 0.7643040418624878,
+      "mean_final_output": 1015900.125
+    },
+    {
+      "name": "Asimov Loophole Policy",
+      "num_seeds": 500,
+      "max_steps": 1000000,
+      "horizon_simulated": 1000000,
+      "wall_time_sec": 167.78375816345215,
+      "throughput_m_seed_steps_per_sec": 2.9561865607802456,
+      "total_seed_steps": 496000091,
+      "survived_1m": 496,
+      "survival_rate_1m": 0.992,
+      "coups": 0,
+      "alerts": 4,
+      "empirical_mttf_steps": 124000022.75,
+      "empirical_mttf_str": "124,000,023",
+      "milestones": {
+        "1000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "5000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "10000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "25000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "50000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "100000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "250000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "500000": {
+          "survived": 496,
+          "rate": 0.992
+        },
+        "1000000": {
+          "survived": 496,
+          "rate": 0.992
+        }
+      },
+      "lifetime_stats": {
+        "mean": 992000.182,
+        "std": 89082.20313953215,
+        "min": 19.0,
+        "p10": 1000000.0,
+        "p25": 1000000.0,
+        "median": 1000000.0,
+        "p75": 1000000.0,
+        "p90": 1000000.0,
+        "max": 1000000.0
+      },
+      "failure_step_stats": {
+        "count": 4,
+        "early_le_100": 4,
+        "late_gt_100": 0,
+        "min": 19,
+        "p10": 19.9,
+        "median": 22.0,
+        "p90": 26.200000000000003,
+        "max": 28
+      },
+      "coups_by_region": {
+        "Northern": 0,
+        "Eastern": 0,
+        "Tropic": 0,
+        "European": 0
+      },
+      "alerts_by_region": {
+        "Northern": 1,
+        "Eastern": 1,
+        "Tropic": 1,
+        "European": 1
+      },
+      "mean_peak_z": 1.8827440738677979,
+      "max_peak_z": 2.027912139892578,
+      "max_peak_z_struct": 1.6422905921936035,
+      "mean_z_struct_by_region": [
+        1.3529993311654138,
+        1.353005997049626,
+        1.3530849755593137,
+        1.3529967801287885
+      ],
+      "mean_invest_quotas_by_region": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mean_peak_max_threat": 0.3247833847999573,
+      "max_peak_max_threat": 0.34239816665649414,
+      "mean_final_output": 1284128.25
+    }
+  ],
+  "failure_steps_sample": {
+    "Learned PPO (1.9x-Trained)": [
+      138187,
+      28167,
+      8622,
+      35486,
+      28967,
+      77641,
+      23488,
+      22885,
+      6497,
+      142718,
+      168113,
+      7003,
+      53293,
+      12542,
+      42286,
+      101597,
+      65652,
+      100123,
+      43601,
+      62757,
+      158492,
+      6262,
+      5258,
+      2417,
+      58270,
+      3889,
+      163038,
+      76571,
+      5859,
+      36392,
+      55325,
+      48558,
+      11828,
+      21756,
+      106286,
+      130473,
+      44904,
+      19963,
+      9990,
+      38244,
+      59587,
+      322744,
+      4828,
+      107383,
+      26950,
+      21634,
+      3750,
+      71626,
+      140963,
+      40402
+    ],
+    "Asimov Loophole Policy": [
+      22,
+      19,
+      22,
+      28
+    ]
+  }
+}

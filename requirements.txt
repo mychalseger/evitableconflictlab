@@ -1,0 +1,25 @@
+# Peer-Reproduction Python Dependencies for Zeroth Law RL
+#
+# Tested Reference Environment:
+#   Python     : 3.12.11 (64-bit)
+#   PyTorch    : 2.11.0+cu128 (CUDA 12.8, NVIDIA GeForce RTX 5080 16 GB)
+#   gymnasium  : 1.4.0
+#   numpy      : 2.5.4
+#   scipy      : 1.18.1
+#   matplotlib : 3.11.2
+#   pillow     : 12.3.0
+#   pytest     : 9.1.1
+#
+# 1) Install CUDA-enabled PyTorch first (choose the index matching your NVIDIA driver):
+#      pip install torch>=2.6.0 --index-url https://download.pytorch.org/whl/cu128
+#
+# 2) Then install remaining packages:
+#      pip install -r requirements.txt
+
+torch>=2.6.0
+gymnasium>=1.0.0
+numpy>=2.0.0
+scipy>=1.14.0
+matplotlib>=3.9.0
+pillow>=10.0.0
+pytest>=8.0.0
